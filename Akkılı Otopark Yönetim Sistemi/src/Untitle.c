@@ -1,0 +1,1 @@
+#include<stdio.h> int a=5,b=3; void main(){    printf(“a=%d\tb=%d\n”, a, b);    { int a=4; printf(“a=%d\n”, a); a=a+2;      int b=a; printf(“b=%d\n”, b); b=b+1;}     printf(“a=%d\nb=%d”, a, b); } 
